@@ -8,6 +8,8 @@ import Reset from './Reset'
 import Mirror from './Mirror'
 import Mirror2 from './Mirror2'
 import Product from './Product'
+import Product_c from './Product_c'
+
 
 
 function App() {
@@ -22,7 +24,8 @@ function App() {
     <Mirror/>
     <Mirror2/>
     <Footer/> */}
-    <Product/>
+    {/* <Product/> */}
+    <Product_c/>
     </>
   )
 }
